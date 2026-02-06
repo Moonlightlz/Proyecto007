@@ -11,7 +11,12 @@
 <body>
     <div id="app">
         <header>
-            <h1>📦 Market Express <span class="version">v1</span></h1>
+                <h1>📦 Market Express <span class="version">v1</span></h1>
+                <!-- Fallback visual para el selector de rol (aparecerá también cuando JS falle) -->
+                <div id="role-selector" class="role-selector">
+                <button id="btn-role-client" type="button">Soy Cliente</button>
+                <button id="btn-role-manager" type="button">Soy Gestor</button>
+                </div>
         </header>
         <main id="main-container"></main>
     </div>
