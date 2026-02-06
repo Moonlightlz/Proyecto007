@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2015",
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "outFile": "./app.js"
+  },
+  "include": [
+    "app.ts"
+  ]
+}
